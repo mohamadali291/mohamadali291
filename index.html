@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lab Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <h1>🧪 Lab Analyzer</h1>
+
+    <div class="search-container">
+      <input id="search" type="text" placeholder="Search tests by name or category..." autocomplete="off" />
+      <ul id="suggestions" class="suggestions"></ul>
+    </div>
+
+    <div class="dropdown-wrapper">
+      <select id="testSelect" size="7" aria-label="List of tests"></select>
+    </div>
+
+    <div class="input-row">
+      <input id="resultInput" type="number" step="any" placeholder="Enter result and press Enter" />
+      <button id="removeAllBtn">🗑 Remove All Tests</button>
+    </div>
+
+    <div id="addedTests" class="results" aria-live="polite"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
